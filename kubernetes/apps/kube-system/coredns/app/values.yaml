@@ -1,0 +1,3 @@
+---
+service:
+  clusterIP: 10.96.0.10
