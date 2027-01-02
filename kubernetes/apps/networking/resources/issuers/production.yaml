@@ -16,4 +16,4 @@ spec:
         selector:
           dnsZones:
             - "bunchweb.host"
-
+            - "liambunch.com"
